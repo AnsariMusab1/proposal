@@ -1,0 +1,83 @@
+1. Advantages
+It makes the billing process faster and easier.
+It helps maintain product and stock records in an organized way.
+It reduces manual work and calculation errors.
+It provides easy management of employee details.
+It helps maintain supplier and product category information.
+It allows users to generate, save, search, and print invoices.
+It helps track daily and date-wise sales information.
+It stores business records in a structured database.
+
+2. Disadvantages
+The system requires a computer to operate.
+Basic computer knowledge is needed to use the application.
+It depends on the computer's hardware and operating system.
+SQLite is suitable for small applications but may not be ideal for large-scale businesses.
+The desktop application does not provide access through a web browser.
+Data may be lost if proper database backups are not maintained.
+The system does not support online payment gateway integration.
+It does not provide cloud-based or multi-branch data synchronization.
+
+3. Hardware Requirements
+Processor: Intel Core i3 or equivalent processor.
+RAM: Minimum 4 GB.
+Hard Disk: Minimum 500 MB of free storage space.
+Display: Standard monitor with a minimum resolution of 1366 × 768.
+Keyboard: Standard keyboard for entering information.
+Mouse: Standard mouse for operating the application.
+Printer: Optional printer for printing customer invoices.
+Power Supply: Reliable electricity supply or UPS for uninterrupted operation.
+
+4. Software Requirements
+Operating System: Windows 10 or Windows 11.
+Programming Language: Python.
+GUI Framework: Tkinter.
+Database: SQLite3.
+Code Editor: Visual Studio Code or PyCharm.
+Image Library: Pillow (PIL).
+Calendar Library: tkcalendar.
+Additional Library: Python email-related libraries for OTP-based password reset functionality.
+
+5. Software Development Methods
+Requirement Analysis: Identify the needs of retail billing and inventory management.
+System Design: Plan the application structure and different modules.
+Database Design: Create tables to store employee, product, supplier, invoice, and sales records.
+Interface Design: Develop a user-friendly graphical interface using Tkinter.
+Module Development: Implement login, employee, category, product, supplier, and billing modules.
+Integration: Connect the application modules with the SQLite3 database.
+Testing: Test login, billing calculations, invoice operations, database functions, and sales records.
+Maintenance: Identify errors and make improvements to the application when required.
+
+6. References
+Python Official Documentation – https://docs.python.org/3/
+Tkinter Official Documentation – https://docs.python.org/3/library/tkinter.html
+SQLite Official Documentation – https://www.sqlite.org/docs.html
+Python SQLite3 Documentation – https://docs.python.org/3/librar/sqlite3.html
+Pillow Documentation – https://pillow.readthedocs.io/
+tkcalendar Documentation – https://tkcalendar.readthedocs.io/
+Python Crash Course – Eric Matthes, No Starch Press.
+Database System Concepts – Silberschatz, Korth, and Sudarshan, McGraw-Hill Education.
+
+7. Motivation (Motive)
+To simplify daily billing activities in retail businesses.
+To reduce the time required for manual billing and record keeping.
+To improve the accuracy of billing calculations.
+To maintain product and stock information systematically.
+To provide an easy way to manage employee and supplier records.
+To make invoice generation and management more convenient.
+To help business owners monitor daily and date-wise sales.
+To develop a simple and useful desktop application using Python.
+
+
+
+Our project is a desktop-based Point-of-Sale and Inventory Management System.
+i have used **Python as the main programming language** for developing the application logic.
+For the frontend, i have used **Tkinter**, which is a Python GUI framework used to create windows, buttons, forms and dashboards.
+
+For the backend operations, i have used Python to handle login authentication, product management, billing calculations, invoice generation and sales tracking.
+
+For database management, i have used **SQLite3**, which stores employee, supplier, category, product and sales records.
+
+i have also used additional libraries such as **Pillow (PIL)** for image handling and **tkcalendar** for date selection.
+
+The application provides an integrated platform for managing retail billing, inventory and sales activities.
